@@ -10,7 +10,7 @@
     "confidence": "confirmed",
     "status": "blooming",
     "statusLabel": "Blooming",
-    "handling": "Deadhead deep and often. Runs to frost, then cut to four inches and mulch.",
+    "handling": "Deadhead deep and often. Runs to frost, then cut to four inches and mulch. Lift and divide it in April, since the spare pieces are free plants for the new dahlia spots.",
     "idNote": "Cultivar unknown. Worth naming if you ever want to reorder the same one.",
     "window": {
       "from": 7,
@@ -21,8 +21,8 @@
       "feed": "Hungry. A spade of compost at planting, then a low-nitrogen feed such as tomato food every two or three weeks through July and August. Stop feeding by the end of August so it hardens off before the wet.",
       "deadhead": "Every few days in season, and cut deep: follow the stem down to a pair of leaves or a side bud and cut there, not just the head off the top. Spent heads are pointed and conical, unopened buds are round and firm.",
       "good": "Fat round buds, thick stems and dark green leaves mean it is happy.",
-      "poor": "Yellowing lower leaves with few buds means hungry or dry. Ragged holes overnight are earwigs or slugs. A white bloom on the leaves late in the season is mildew and is not worth treating.",
-      "endOfSeason": "Frost blackens the foliage, usually mid-November. Cut the stalks to about four inches, cap the hollow stems so rain cannot funnel into the crown, and mulch over the top.",
+      "poor": "Yellowing lower leaves with few buds means hungry or dry. Tall and leafy with hardly any flowers means too much nitrogen or too crowded. Many thin stems with smaller flowers from a clump that has been in a few years means it wants dividing in spring. Ragged holes overnight are earwigs or slugs. A white bloom on the leaves late in the season is mildew and is not worth treating.",
+      "endOfSeason": "Frost blackens the foliage, so watch the forecast rather than the calendar. Cut the stalks to about four inches, cap the hollow stems so rain cannot funnel into the crown, and mulch over the top.",
       "propagate": "Divide the tubers in spring, not when you lift them: wait until the eyes are visible and swelling, then cut so every piece has an eye. A piece without an eye never grows. Buy new tubers in late winter, which is when the good ones sell out."
     },
     "art": {
@@ -51,6 +51,40 @@
           "url": "https://www.youtube.com/watch?v=jS-c2qV2qY4"
         }
       ]
+    }
+  },
+  {
+    "id": "dahlia-new",
+    "name": "New dahlias",
+    "variety": "varieties to choose, tubers ordered in January",
+    "beds": [
+      "street-1",
+      "street-2"
+    ],
+    "type": "tender perennial",
+    "confidence": "confirmed",
+    "planned": true,
+    "status": "watch",
+    "statusLabel": "Planned, spots to stake",
+    "handling": "Going into both street boxes next May, at canes staked this autumn, eighteen inches to two feet apart. Both boxes are full sun and raised, which is what dahlias want. The weak point is water: they are the thirstiest thing in the garden and both boxes are hose-watered, so a soaker line on a timer is part of the plan. Everything that makes them big is on the Street Bed Box 1 plan.",
+    "idNote": "",
+    "window": {
+      "from": 7,
+      "to": 10,
+      "kind": "flowers"
+    },
+    "care": {
+      "feed": "Compost in October and a spadeful in the planting hole, then a low-nitrogen feed such as tomato food every two or three weeks through July and August. Stop by the end of August. Never a high-nitrogen feed: it gives leaves instead of flowers.",
+      "deadhead": "Every few days from July, cutting back to a pair of leaves rather than just the head. For big flowers also disbud: pinch off the two small side buds beside each fat centre bud while they are pea-sized.",
+      "good": "A bushy plant with four to six thick stems after pinching, dark green leaves, and fat round buds held well above the foliage.",
+      "poor": "One tall thin stem means it was not pinched. Buds stalling brown in August mean it went dry. Leafy with few buds means too much feed or too little room. Shoots chewed to the ground in May are slugs.",
+      "endOfSeason": "After the first frost blackens the foliage, cut to four inches, cap the hollow stems and mulch over, the same as the existing dahlia. In a raised box that drains, leaving them in the ground is a reasonable bet here.",
+      "propagate": "Divide in spring once the eyes swell, every year or two, following the steps on the dahlia card. New varieties are bought as tubers in January, which is when the good ones are still available."
+    },
+    "art": {
+      "form": "mixed",
+      "petal": "#D9573F",
+      "centre": "#E8C13A"
     }
   },
   {

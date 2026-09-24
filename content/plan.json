@@ -310,7 +310,8 @@
         ],
         "done": false,
         "body": [
-          "Street Bed 2 is the sowing bed, because pulling the spent poppies opens real ground. Larkspur, nigella, bachelor's button, breadseed poppy, calendula, orlaya. Scatter, press in, do not bury deep, keep damp until the rains take over."
+          "Street Bed 2 is the sowing bed, because pulling the spent poppies opens real ground. Larkspur, nigella, bachelor's button, breadseed poppy, calendula, orlaya. Scatter, press in, do not bury deep, keep damp until the rains take over.",
+          "If dahlias are going into this box, stake their spots first and sow around them, leaving a clear circle about a foot and a half across at every cane."
         ],
         "slip": "closes",
         "ifSkipped": "Sow in spring instead and you get later, smaller, shorter-lived plants. The fall window does not come back."
@@ -488,6 +489,23 @@
     "note": "",
     "tasks": [
       {
+        "id": "stake-dahlia-spots",
+        "title": "Stake where the new dahlias will go",
+        "weight": "grow",
+        "slip": "costs",
+        "ifSkipped": "The fall sowing, the gladiolus corms and the bulbs fill the ground over the autumn, and in May you are choosing between digging up healthy plants and squeezing tubers into gaps too small for them.",
+        "beds": [
+          "street-1",
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "Decide how many dahlias each box gets and push a cane into every spot, eighteen inches apart, two feet for the big-flowered kinds. Crowding is the main reason dahlias come small, so err towards fewer. In Street Bed Box 2 keep them clear of the oregano and the hardy geranium.",
+          "Everything that goes in this autumn goes around the canes: the hardy annuals, the gladiolus corms when they are spread, the bulbs. The canes stay in over winter and become the stakes in May."
+        ]
+      },
+      {
         "id": "stop-feeding",
         "title": "Stop all fertilizing",
         "weight": "grow",
@@ -610,10 +628,11 @@
         "flags": [],
         "done": false,
         "body": [
-          "An inch or two over the soil surface, not piled against any crowns. Winter rain works it in for you."
+          "An inch or two over the soil surface, not piled against any crowns. Winter rain works it in for you.",
+          "Go thicker on the staked dahlia spots, two or three inches, since those are the hungriest plants in either box. In Street Bed Box 2 keep the rest of the bed thin: the fall-sown annuals flower better in lean ground."
         ],
         "slip": "safe",
-        "ifSkipped": "Soil improves more slowly. Nothing is damaged."
+        "ifSkipped": "Soil improves more slowly. Nothing is damaged, and the dahlia spots can have their compost at planting instead."
       },
       {
         "id": "spare-the-herbs",
@@ -834,11 +853,75 @@
     }
   },
   {
+    "id": "winter",
+    "title": "Winter",
+    "window": "Dec – Feb",
+    "note": "",
+    "tasks": [
+      {
+        "id": "order-dahlia-tubers",
+        "title": "Order the dahlia tubers",
+        "weight": "check",
+        "slip": "costs",
+        "ifSkipped": "The named varieties sell out by February. You can still buy in spring from what is left in the garden centre bins, which are smaller tubers and not always what the label says.",
+        "beds": [
+          "street-1",
+          "street-2"
+        ],
+        "flags": [
+          "January"
+        ],
+        "done": false,
+        "body": [
+          "Count the canes, then order that many and no more. Buy from a dahlia specialist: the tubers are bigger, they come labelled true, and they ship at planting time. Most open orders in December or January and the popular ones are gone within weeks.",
+          "For boxes beside the sidewalk, three to four foot varieties are the sweet spot. Dinnerplate types give the biggest flowers but need the firmest staking and strict disbudding. Ball and decorative types, like the yellow one already in Street Bed Box 1, are the most forgiving."
+        ]
+      }
+    ]
+  },
+  {
     "id": "next-spring",
     "title": "Next spring",
     "window": "Mar - early Jun",
     "note": "The plan used to stop at first frost, which meant the one job that decides whether the sunflowers come up strong had nowhere to live. The standing routine below covers the general spring work; these are the dated, bed-specific ones.",
     "tasks": [
+      {
+        "id": "divide-old-dahlia",
+        "title": "Lift and divide the old dahlia",
+        "weight": "grow",
+        "slip": "costs",
+        "ifSkipped": "It comes up anyway, as a thicket of thin stems with smaller flowers, and gets a bit worse every year it is left.",
+        "beds": [
+          "street-1"
+        ],
+        "flags": [
+          "April"
+        ],
+        "done": false,
+        "body": [
+          "Once the eyes have started to swell, fork the clump up gently from well out, divide it following the steps on the dahlia card, and replant the best piece in its old spot with fresh compost under it.",
+          "Every spare piece with an eye and a sound tuber is a free dahlia for one of the new canes. If the clump turns out to have rotted over winter, that tells you to lift and store it indoors next autumn."
+        ]
+      },
+      {
+        "id": "plant-dahlias",
+        "title": "Plant the dahlias once the soil is warm, and stake at the same time",
+        "weight": "grow",
+        "slip": "costs",
+        "ifSkipped": "Planted in June they still flower, just from August rather than July. Planting early is the worse mistake: a tuber in cold wet soil rots.",
+        "beds": [
+          "street-1",
+          "street-2"
+        ],
+        "flags": [
+          "Early to mid May"
+        ],
+        "done": false,
+        "body": [
+          "Wait for the soil to reach 60°F, which the soil thermometer tells you, usually early to mid May. At each cane dig a hole a spade deep, work a spadeful of compost into the bottom, and lay the tuber on its side six inches down with the eye pointing up, right beside the cane. Backfill and do not water until green shoots show.",
+          "Slug bait the day the first shoots break the surface. A dahlia shoot is one night's work for a Seattle slug, and the tuber loses weeks regrowing it."
+        ]
+      },
       {
         "id": "cut-standing-stems",
         "title": "Cut down everything left standing",
@@ -1001,6 +1084,84 @@
           "A balanced feed in June, after the first flush of fruit, and again in the second half of July. Two feeds, and that is the whole year.",
           "Nothing after July. Feeding into the autumn pushes soft growth exactly when the plant should be shutting down, and that growth is what the first frost takes.",
           "Keep it off the beans, which want none and give vine instead of pods when fed. Compost goes on in spring as a top-dress, kept clear of the crowns, which rot if buried."
+        ]
+      },
+      {
+        "id": "pinch-dahlias",
+        "title": "Pinch the dahlia tips at a foot tall",
+        "weight": "grow",
+        "slip": "costs",
+        "ifSkipped": "Nothing dies. You get one tall main stem that flops, and fewer flowers on it.",
+        "beds": [
+          "street-1",
+          "street-2"
+        ],
+        "flags": [
+          "Early June"
+        ],
+        "done": false,
+        "body": [
+          "When each plant has three or four pairs of leaves, snip out the growing tip just above a pair. One stem becomes four to six, the plant stands better, and it carries far more flowers for the sake of a week or two's delay.",
+          "Tie the main stems loosely to the stake as they grow, a new tie every foot or so."
+        ]
+      },
+      {
+        "id": "dahlia-watering",
+        "title": "Get a soaker line on the street boxes before July",
+        "weight": "check",
+        "slip": "costs",
+        "ifSkipped": "Hand watering works only if it is steady. Every dry week in August costs a fortnight of buds, and the plants never reach the size they could.",
+        "beds": [
+          "street-1",
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "Dahlias are the thirstiest plants in the garden and they are in the two boxes that get water by hose, in bursts. A soaker hose snaked around the dahlias on a tap timer, running deeply twice a week from July, takes the remembering out of it.",
+          "Mulch the boxes once the soil has warmed in mid-June, not before, since mulch on cold soil keeps it cold."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "next-summer",
+    "title": "Next summer",
+    "window": "Jul – Sep",
+    "note": "Where the size of the dahlias gets decided. Deadheading is on the dahlia card; these are the two jobs that make the difference between good dahlias and big ones.",
+    "tasks": [
+      {
+        "id": "disbud-dahlias",
+        "title": "Disbud the dahlias for bigger flowers",
+        "weight": "grow",
+        "slip": "safe",
+        "ifSkipped": "You get more flowers, each one smaller and on a shorter stem. Plenty of people prefer that.",
+        "beds": [
+          "street-1",
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "Each stem tip usually carries three buds, a fat one in the middle and two smaller ones either side. Pinch off the two side buds while they are pea-sized, and the stem puts everything into one flower, bigger and on a longer stem for cutting.",
+          "Do it on each walk past from the first buds in July. It takes seconds per stem, and it is the single thing that gives the big ones."
+        ]
+      },
+      {
+        "id": "feed-dahlias",
+        "title": "Feed the dahlias lightly every few weeks",
+        "weight": "grow",
+        "slip": "costs",
+        "ifSkipped": "Fewer and smaller flowers by late August, and yellowing lower leaves. The plants survive.",
+        "beds": [
+          "street-1",
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "A low-nitrogen feed such as tomato food every two or three weeks from July, watered in on damp soil. Stop at the end of August so the tubers ripen before the wet rather than pushing soft growth.",
+          "High-nitrogen feeds are the thing to avoid: they give a big leafy plant with few flowers and tubers that rot over winter."
         ]
       }
     ]

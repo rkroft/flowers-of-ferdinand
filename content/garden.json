@@ -225,7 +225,64 @@
         "h": 67
       },
       "description": "The cut-flower box. Dahlias, gaillardia, scabiosa, cosmos and sunflowers, all still going. Needs constant deadheading for the next ten weeks.",
-      "watering": "Hose, by hand"
+      "watering": "Hose, by hand",
+      "plan": {
+        "goal": "More dahlias, and each one a stout bushy plant carrying big flowers on long stems from July to frost, rather than a crowded row of thin ones.",
+        "method": [
+          {
+            "title": "Pick the spots and stake them",
+            "when": "Late September, before the fall sowing and the bulbs go in",
+            "body": "Dahlias want eighteen inches each way, two feet for the big-flowered kinds. Crowding is what gives thin stems, small flowers and mildew, so fewer plants with room beats more plants squeezed in. Push a cane into each spot now so nothing else gets planted there over the autumn."
+          },
+          {
+            "title": "Feed the soil, not the plant",
+            "when": "October top-dress, then again at planting",
+            "body": "Two or three inches of compost over the dahlia spots in October, and the worms have it worked in by May. At planting, another spadeful in the bottom of each hole. That is all the soil preparation there is. No fresh manure and no high-nitrogen feed: nitrogen makes a tall leafy plant with soft stems and few flowers, and tubers that rot in the ground."
+          },
+          {
+            "title": "Order tubers early",
+            "when": "January",
+            "body": "From a dahlia specialist rather than a bag in a garden centre bin. Specialist tubers are bigger and true to their label, and the good ones sell out by February. Pick three to four foot varieties for a box beside the sidewalk; the dinnerplate kinds are spectacular but need the most staking and disbudding."
+          },
+          {
+            "title": "Divide the old clump",
+            "when": "April, once the eyes swell",
+            "body": "The dahlia already in this box gets lifted, divided and the best piece replanted. An old undivided clump sends up a thicket of thin stems with smaller flowers. The spare pieces are free dahlias for Street Bed Box 2."
+          },
+          {
+            "title": "Plant into warm soil, stake at the same time",
+            "when": "Early to mid May, once the soil is at 60°F",
+            "body": "Cold wet soil is what rots a tuber, not frost. Drive the stake first, then lay the tuber on its side six inches down beside it with the eye pointing up, so you never spear it later. Do not water until green shoots show: the tuber carries what it needs and water on a dormant tuber in cold ground rots it."
+          },
+          {
+            "title": "Pinch once",
+            "when": "Early June, at about a foot tall",
+            "body": "Snip the growing tip out just above the third or fourth pair of leaves. One stem becomes four to six, the plant stays bushier and stands better, and you get far more flowers for a week or two of delay."
+          },
+          {
+            "title": "Water steadily, feed lightly",
+            "when": "July and August",
+            "body": "Deep water twice a week in dry weather, and mulch once the soil has warmed in mid-June. Bursts do not work for dahlias: a week of dry soil in August stops bud set and it takes a fortnight to restart. A low-nitrogen feed such as tomato food every two or three weeks, stopping at the end of August."
+          },
+          {
+            "title": "Disbud for big flowers",
+            "when": "From the first buds in July",
+            "body": "Each stem tip usually carries three buds, a fat one in the middle and two smaller ones either side. Pinch the two side buds off while they are pea-sized. All the stem's effort goes into one flower, which comes bigger and on a longer stem. This is the whole secret of the big ones. Skip it and you get more, smaller flowers, which is also fine."
+          },
+          {
+            "title": "Deadhead deep, then put them to bed",
+            "when": "July to first frost",
+            "body": "Cut spent flowers back to a pair of leaves every few days, and cut blooms for the house, which counts as deadheading. After the first frost blackens the foliage, cut to four inches, cap the stems and mulch, as for the existing plant."
+          }
+        ],
+        "watch": [
+          "Shoots chewed to stumps overnight in May: slugs. The tuber usually tries again but loses weeks. Bait as the first shoots show, not after.",
+          "Tall, leafy and hardly any buds: too much nitrogen, or too crowded. Stop feeding and space wider next year.",
+          "Many thin stems and smallish flowers from a plant that has been in a few years: the clump is overcrowded and wants dividing in spring.",
+          "Buds that stall and go brown at the tips in August: the box went dry. Water deeply and expect a gap before the next flush.",
+          "White powder on the leaves from September: mildew. Crowding and the season cause it, it is not worth treating, and it does not harm the tubers."
+        ]
+      }
     },
     {
       "id": "street-2",
@@ -241,8 +298,37 @@
         "w": 73,
         "h": 67
       },
-      "description": "Mostly finished and holding a lot of seed. One good clearing pass now, then it becomes the place hardy annuals get sown in September.",
-      "watering": "Hose, by hand"
+      "description": "Mostly finished and holding a lot of seed. One good clearing pass now, then it becomes the place hardy annuals get sown in September, with spots held back for dahlias from next May.",
+      "watering": "Hose, by hand",
+      "plan": {
+        "goal": "The spring sowing bed that hands over to dahlias: fall-sown annuals flower May to July, and dahlias carry it from July to frost.",
+        "method": [
+          {
+            "title": "Stake the dahlia spots before sowing",
+            "when": "Late September",
+            "body": "Decide where the dahlias go and push in a cane at each, eighteen inches to two feet apart and clear of the oregano and the hardy geranium. Sow the hardy annuals around them, leaving a clear circle about a foot and a half across at every cane."
+          },
+          {
+            "title": "Compost the dahlia spots, not the whole bed",
+            "when": "October",
+            "body": "The poppies, larkspur and nigella do best in lean ground and flop in rich soil. Give the dahlia circles their two or three inches of compost and the rest of the bed a light dusting at most."
+          },
+          {
+            "title": "Plant into the reserved circles",
+            "when": "Early to mid May, once the soil is at 60°F",
+            "body": "Same as Street Bed Box 1: stake first, tuber six inches down on its side, no water until shoots show. The annuals will be knee high by then, which is fine, the dahlias are slow for the first month."
+          },
+          {
+            "title": "Pull the annuals as they finish",
+            "when": "July",
+            "body": "Once the larkspur and poppies have shed their seed, pull them so the dahlias get the light and the air. Crowded dahlias in August are the mildewed ones. Pinching, watering, disbudding and deadheading are the same as in Street Bed Box 1."
+          }
+        ],
+        "watch": [
+          "Dahlias drawn tall and pale in June: the annuals around them are shading them. Pull back the nearest ones.",
+          "Shoots chewed to stumps overnight in May: slugs, which the annual seedlings around them also shelter. Bait as the first shoots show."
+        ]
+      }
     },
     {
       "id": "driveway-1",

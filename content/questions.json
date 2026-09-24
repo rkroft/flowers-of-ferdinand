@@ -28,5 +28,11 @@
     "question": "Does the Side Bed Box drain, or does water sit in it?",
     "detail": "The box is about six inches deep and set in concrete on every side. A shallow box on a hard base can be dry on the surface and sodden at the bottom at the same time, because the water has nowhere to go. It matters for the garlic above all, which sits in that bed from October through the wettest months of the year and rots in wet ground. The check is easy: an hour after hard rain, look at whether water is standing on the surface, and over the following days whether the base stays sodden. If it does, the box needs drainage before the garlic goes in rather than after. Still open is whether there is soil under the box or bare slab.",
     "answer": "No. Water has never been seen sitting in the box after heavy rain, so it drains. That clears the one thing that could have ruled out garlic, which sits in this bed from October through the wettest months and rots in ground that stays wet. Whether there is soil under the box or bare slab is still unknown, but with the box draining freely it stops mattering for anything in the current plan."
+  },
+  {
+    "id": "street-box-size",
+    "question": "How big and how deep are the two street boxes?",
+    "detail": "This decides how many dahlias fit. At eighteen inches apart, a box four feet by four takes about four, and a box six feet long takes six to eight. Depth matters too: tubers go six inches down and the roots want at least a foot of soil below the surface. A tape measure along each side and a cane pushed straight down until it hits bottom answers both.",
+    "answer": null
   }
 ]
