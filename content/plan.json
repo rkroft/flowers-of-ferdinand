@@ -868,6 +868,22 @@
         "body": [
           "Inside length and width, and the soil depth at a few spots. The rough figures are about two and a half feet square and 36 inches deep."
         ]
+      },
+      {
+        "id": "ph-test-street-2",
+        "title": "Test the pH in Street Bed Box 2",
+        "weight": "check",
+        "slip": "safe",
+        "ifSkipped": "The dahlias still grow. You just will not know whether the soil is too acid, and lime added later works too slowly to help this year.",
+        "beds": [
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "A cheap kit from a garden center. Take soil from three or four spots about four inches down, mix it, and test that. Dahlias like 6.5 to 7, and Seattle soil usually runs acid.",
+          "Lime only if it reads below about 6, and only the amount the kit or bag says for that reading. Add it in winter, because it takes months to work. No lime on a guess."
+        ]
       }
     ]
   },
