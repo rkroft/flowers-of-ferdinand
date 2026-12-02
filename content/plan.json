@@ -764,7 +764,7 @@
         "title": "Put the dahlias to bed",
         "weight": "now",
         "beds": [
-          "street-1"
+          "street-2"
         ],
         "flags": [],
         "done": false,
@@ -832,6 +832,44 @@
       "title": "And then the front beds do the work",
       "body": "Spring is when the standing seedheads come down, the oregano gets hard-pruned into old wood, and the mulch comes off the dahlia crowns. It is also when the front beds pay out, with no input from you beyond having planted the bulbs. Leave every bulb leaf until it has yellowed completely: that is when next year's flower gets made."
     }
+  },
+  {
+    "id": "this-winter",
+    "title": "This winter",
+    "window": "Dec – Feb",
+    "note": "",
+    "tasks": [
+      {
+        "id": "order-dahlia-tubers",
+        "title": "Order three dahlia tubers",
+        "weight": "now",
+        "slip": "costs",
+        "ifSkipped": "You can still buy in spring, but the varieties you wanted will be gone. Dividing your own dahlia in April is the free fallback.",
+        "beds": [
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "Three ball, pompon or small decorative tubers, three to four feet tall, for the three empty corners of Street Bed Box 2. The good varieties sell out by February. No dinnerplates: the box is too small."
+        ]
+      },
+      {
+        "id": "measure-street-2",
+        "title": "Measure Street Bed Box 2 exactly",
+        "weight": "check",
+        "slip": "safe",
+        "ifSkipped": "The plan already works on the rough numbers. Exact ones only confirm the tuber count.",
+        "beds": [
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "Inside length and width, and the soil depth at a few spots. The rough figures are about two and a half feet square and 36 inches deep."
+        ]
+      }
+    ]
   },
   {
     "id": "next-spring",
@@ -1001,6 +1039,66 @@
           "A balanced feed in June, after the first flush of fruit, and again in the second half of July. Two feeds, and that is the whole year.",
           "Nothing after July. Feeding into the autumn pushes soft growth exactly when the plant should be shutting down, and that growth is what the first frost takes.",
           "Keep it off the beans, which want none and give vine instead of pods when fed. Compost goes on in spring as a top-dress, kept clear of the crowns, which rot if buried."
+        ]
+      },
+      {
+        "id": "clear-street-2",
+        "title": "Clear Street Bed Box 2 for the dahlias",
+        "weight": "grow",
+        "slip": "costs",
+        "ifSkipped": "Anything left in the box competes with the dahlias all summer, and a perennial moved once it is in full growth sulks.",
+        "beds": [
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "In March, move out the oregano, hardy geranium, shasta daisies and gladiolus corms, and pull the gaillardia and any poppy or cosmos seedlings. Leave the yellow dahlia. Bin the snapdragons if they show rust."
+        ]
+      },
+      {
+        "id": "prep-street-2",
+        "title": "Compost, fertilizer and stakes into Street Bed Box 2",
+        "weight": "grow",
+        "slip": "costs",
+        "ifSkipped": "The dahlias still grow, with fewer flowers, and stakes put in later risk spearing the tubers.",
+        "beds": [
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "In April, once the soil crumbles rather than sticks. Two to three inches of compost forked in lightly, a low-nitrogen fertilizer, and a stake at each of the four planting spots."
+        ]
+      },
+      {
+        "id": "plant-dahlias",
+        "title": "Plant the dahlia tubers",
+        "weight": "now",
+        "slip": "costs",
+        "ifSkipped": "Planted late, they flower late. Planted into cold soil, they rot.",
+        "beds": [
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "Late April to mid-May, once the soil is about 60 degrees. Four to six inches deep, eye up, beside the stake. No water until the shoots show. Divide the existing dahlia first if you want extra plants."
+        ]
+      },
+      {
+        "id": "slug-watch-dahlias",
+        "title": "Slug bait on the dahlia shoots",
+        "weight": "check",
+        "slip": "costs",
+        "ifSkipped": "A dahlia shoot is one night's work for a slug. It usually regrows, weeks behind.",
+        "beds": [
+          "street-2"
+        ],
+        "flags": [],
+        "done": false,
+        "body": [
+          "Iron phosphate bait as soon as the first shoots appear, and again after rain, until the plants are a foot tall."
         ]
       }
     ]

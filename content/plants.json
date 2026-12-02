@@ -4,13 +4,13 @@
     "name": "Dahlia",
     "variety": "yellow ball or decorative type",
     "beds": [
-      "street-1"
+      "street-2"
     ],
     "type": "tender perennial",
     "confidence": "confirmed",
-    "status": "blooming",
-    "statusLabel": "Blooming",
-    "handling": "Deadhead deep and often. Runs to frost, then cut to four inches and mulch.",
+    "status": "finished",
+    "statusLabel": "Overwintering",
+    "handling": "The one plant staying in Street Bed Box 2 as it becomes the dahlia bed. Overwintering in the ground under mulch. Lift and divide it in April if you want more plants of the same yellow for free.",
     "idNote": "Cultivar unknown. Worth naming if you ever want to reorder the same one.",
     "window": {
       "from": 7,
@@ -65,7 +65,7 @@
     "confidence": "confirmed",
     "status": "blooming",
     "statusLabel": "Blooming",
-    "handling": "Deadhead relentlessly. Dies of wet feet here, never of cold, so keep the crown dry and open.",
+    "handling": "Deadhead relentlessly. Dies of wet feet here, never of cold, so keep the crown dry and open. The Street Bed Box 2 plant comes out in March for the dahlias. It moves badly, so let it go or let it seed into another bed.",
     "idNote": "",
     "window": {
       "from": 6,
@@ -330,7 +330,7 @@
     "confidence": "confirmed",
     "status": "watch",
     "statusLabel": "Spikes done",
-    "handling": "Spike off now, leaves stay until fully yellow. Overwinters in these beds already. Inspect each corm when lifting and spreading in fall.",
+    "handling": "Spike off now, leaves stay until fully yellow. Overwinters in these beds already. Inspect each corm when lifting and spreading in fall. The Street Bed Box 2 corms do not go back into that box: it is becoming the dahlia bed. Replant them in Street Bed Box 1 or Driveway Bed 2.",
     "idNote": "Confirmed as present. See the crocosmia entry for whether every strap-leaved clump is actually a glad.",
     "window": {
       "from": 7,
@@ -375,7 +375,7 @@
     "confidence": "confirmed",
     "status": "finished",
     "statusLabel": "Finishing",
-    "handling": "Self-sows freely. Leave it to do that.",
+    "handling": "Self-sows freely. Leave it to do that. Pull any seedlings in Street Bed Box 2 in March, before the dahlias go in.",
     "idNote": "",
     "window": {
       "from": 5,
@@ -407,7 +407,7 @@
     "confidence": "confirmed",
     "status": "watch",
     "statusLabel": "Seed now",
-    "handling": "Shake pods where you want them, then pull the plants. Will not transplant and resents spring sowing.",
+    "handling": "Shake pods where you want them, then pull the plants. Will not transplant and resents spring sowing. Street Bed Box 2 is becoming the dahlia bed, so pull any seedlings that come up there in March, and pick a new bed to scatter seed in next autumn.",
     "idNote": "",
     "window": {
       "from": 5,
@@ -440,7 +440,7 @@
     "confidence": "confirmed",
     "status": "watch",
     "statusLabel": "Rusted, remove",
-    "handling": "Rust confirmed in Street Bed Box 1. Pull the affected plants out entirely rather than cutting and leaving them, and bag them for the bin.",
+    "handling": "Rust confirmed in Street Bed Box 1. Pull the affected plants out entirely rather than cutting and leaving them, and bag them for the bin. The rust is confirmed in Box 1. Check the Street Bed Box 2 plants for spots too: they come out either way, because that box becomes the dahlia bed.",
     "idNote": "",
     "window": {
       "from": 6,
@@ -453,7 +453,7 @@
       "good": "Clean green stems and leaves, with new side spikes coming after each cut.",
       "poor": "Rust, which is what yours has. It shows as brown or rusty-orange pustules, mostly on the undersides of leaves and speckling the stems, and the leaves yellow and drop from the bottom up. It is very common on snapdragons here, and it is host-specific: Puccinia antirrhini attacks snapdragons and nothing else, so the gladiolus behind them and everything else in the bed are not at risk from it.",
       "endOfSeason": "This is a change from what I told you before. I said to cut the spent spikes and leave the plants standing, because snapdragons often overwinter here and come back. With rust that is exactly the wrong move: the fungus survives the winter on living plants and on fallen debris, so leaving them is how you guarantee it returns. Pull the affected plants out roots and all, rake up the fallen leaves underneath, and bag the lot for the bin. Do not compost it, because a home heap rarely gets hot enough to kill the spores.",
-      "propagate": "Do not save seed from rusted plants and do not let them self-sow where they stand. Buy fresh seed or plants next spring, put them somewhere else in the garden rather than back in the same spot, look for varieties sold as rust-resistant, space them so air moves between them, and water the soil rather than the foliage."
+      "propagate": "These plants have lasted several seasons and survived a move, so the strain is worth keeping. Before pulling them, take three to six shoot tips with no spots on either side of the leaf, root them indoors in damp potting mix on a cool bright windowsill, bin any that show spots, and plant the clean ones out in April in a bed snapdragons have not grown in. Dry seed from these plants is a lower-risk backup, since rust is not usually carried inside the seed, but seedlings may not match the parent. Do not let them self-sow where they stand. Otherwise buy fresh seed or plants next spring, put them somewhere else in the garden rather than back in the same spot, look for varieties sold as rust-resistant, space them so air moves between them, and water the soil rather than the foliage."
     },
     "art": {
       "form": "spike",
@@ -471,8 +471,8 @@
     "type": "perennial herb",
     "confidence": "confirmed",
     "status": "blooming",
-    "statusLabel": "In flower",
-    "handling": "Shear a third off now and dry the leaves. Hard prune into old wood in spring, not in fall.",
+    "statusLabel": "Move in March",
+    "handling": "Shear a third off now and dry the leaves. Hard prune into old wood in spring, not in fall. Coming out of Street Bed Box 2 in March, which becomes the dahlia bed. Where it goes is still open.",
     "idNote": "",
     "window": {
       "from": 7,
@@ -526,8 +526,8 @@
     "type": "perennial",
     "confidence": "confirmed",
     "status": "blooming",
-    "statusLabel": "Blooming",
-    "handling": "Shear to a few inches for fresh foliage and often a second flush of flowers.",
+    "statusLabel": "Move in March",
+    "handling": "Shear to a few inches for fresh foliage and often a second flush of flowers. Coming out of Street Bed Box 2 in March, which becomes the dahlia bed. Where it goes is still open.",
     "idNote": "",
     "window": {
       "from": 5,
@@ -718,13 +718,14 @@
     "name": "Shasta daisy",
     "variety": "Leucanthemum",
     "beds": [
-      "path-bed"
+      "path-bed",
+      "street-2"
     ],
     "type": "perennial",
     "confidence": "confirmed",
     "status": "finished",
     "statusLabel": "Gone over",
-    "handling": "Cut the spent stems down to the low green mound at the base. Divide every three years or so: the centre dies out and the flowering moves to the edges.",
+    "handling": "Cut the spent stems down to the low green mound at the base. Divide every three years or so: the centre dies out and the flowering moves to the edges. Some have self-sown into Street Bed Box 2, which is becoming the dahlia bed: lift those with a trowel in March and move them to a sunny bed. Cutting the spent stems before they set seed stops more of them turning up there.",
     "idNote": "",
     "window": {
       "from": 6,

@@ -2,7 +2,7 @@
   "title": "Flowers of Ferdinand",
   "standfirst": "",
   "eyebrow": "",
-  "updated": "2026-09-08",
+  "updated": "2026-12-02",
   "season": "2026",
   "meta": [
     {
@@ -224,13 +224,13 @@
         "w": 73,
         "h": 67
       },
-      "description": "The cut-flower box. Dahlias, gaillardia, scabiosa, cosmos and sunflowers, all still going. Needs constant deadheading for the next ten weeks.",
+      "description": "The cut-flower box. Gaillardia, scabiosa, cosmos and sunflowers, all still going. Needs constant deadheading for the next ten weeks.",
       "watering": "Hose, by hand"
     },
     {
       "id": "street-2",
       "name": "Street Bed Box 2",
-      "role": "Seed and sowing",
+      "role": "Dahlia bed from 2027",
       "aspect": "North side, past the sidewalk",
       "exposure": "Full sun",
       "sun": "full",
@@ -241,8 +241,48 @@
         "w": 73,
         "h": 67
       },
-      "description": "Mostly finished and holding a lot of seed. One good clearing pass now, then it becomes the place hardy annuals get sown in September.",
-      "watering": "Hose, by hand"
+      "description": "About two and a half feet square and about 36 inches deep, measurements approximate. Becoming an all-dahlia bed in spring 2027: everything except the existing yellow dahlia comes out in March. Room for four dahlias at most.",
+      "watering": "Hose, by hand",
+      "plan": {
+        "goal": "A small square of dahlias for cutting, four plants and nothing else.",
+        "method": [
+          {
+            "title": "Order the tubers",
+            "when": "December to January, before the good ones sell out in February",
+            "body": "Three tubers, one for each empty corner, with your existing yellow dahlia in the fourth. Pick ball, pompon or small decorative types, three to four feet tall: they suit a small box, need less staking and are the best for cutting. Skip dinnerplates, which need two to three feet each. If you would rather not buy any, dividing your own dahlia in April can fill the box for free, all in the same yellow."
+          },
+          {
+            "title": "Clear everything else out",
+            "when": "March, once the soil is not sticky",
+            "body": "Oregano, hardy geranium, shasta daisies, gaillardia, snapdragons and the gladiolus corms all come out. Move the perennials while they are still dormant, which is when they move best here. Pull any poppy and cosmos seedlings while they are small. Bin the snapdragons if they show rust."
+          },
+          {
+            "title": "Prepare the soil and put the stakes in",
+            "when": "April",
+            "body": "Two to three inches of compost forked in lightly, plus a low-nitrogen fertilizer such as bone meal or a 5-10-10 at planting. High nitrogen gives leaves instead of flowers. Put one stake at each planting spot now, so you never spear a tuber later."
+          },
+          {
+            "title": "Plant the tubers",
+            "when": "Late April to mid-May, once the soil is about 60 degrees",
+            "body": "Lay each tuber flat about four to six inches deep with the eye pointing up, next to its stake. Do not water until shoots show, because a tuber sitting in cold wet soil rots."
+          },
+          {
+            "title": "Water steadily all summer",
+            "when": "July to September",
+            "body": "Deep water once or twice a week. Dahlias stop setting buds the moment they go dry, and this box is hand-watered. A soaker hose or a drip line turns it from a chore into nothing."
+          },
+          {
+            "title": "Put them to bed",
+            "when": "After the first frost, every year",
+            "body": "Cut to four inches, cap the hollow stems, mulch thickly. A raised box gets colder than ground-level soil because its sides are exposed, so lift the tubers if a hard freeze is forecast."
+          }
+        ],
+        "watch": [
+          "Shoots chewed to stubs overnight in May: slugs. Put down iron phosphate bait as soon as the first shoots appear.",
+          "Plenty of leaves but few buds: too much nitrogen, or too dry in July.",
+          "Plants leaning into each other with grey mould on the buds: too crowded. Four is the limit in this box."
+        ]
+      }
     },
     {
       "id": "driveway-1",
